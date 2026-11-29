@@ -107,7 +107,7 @@ An interactive Power BI report was developed, consisting of three main analytica
 ![Sales Diagnostics](screenshots/sales-diagnostics.png)
 
 ### Time Analysis
-![Time Analysis](screenshots/screenshots/Tooltip_Time-analysis+KPI.png)
+![Time Analysis](screenshots/screenshots/Tooltip-Time-analysis+KPI.png)
 
 ## 7. Key Business Insights & Recommendations
 
