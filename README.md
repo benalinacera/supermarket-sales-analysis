@@ -6,8 +6,11 @@ This project focuses on analyzing supermarket sales data to evaluate business pe
 
 The project follows an end-to-end data analysis workflow, using Python for data exploration and statistical analysis, and Power BI for interactive data visualization and business intelligence reporting.
 
-## 2. Dataset Description
 
+
+
+## 2. Dataset Description
+**Source:** [Google Drive – Data Cleaning 3](https://drive.google.com/drive/folders/1i89UDyGHrTsuUEV9V_LJdo02KVxyDho1)
 The dataset contains 1,000 transactions collected across three supermarket branches over a three-month period (January–March 2019).
 
 It includes 17 columns covering:
