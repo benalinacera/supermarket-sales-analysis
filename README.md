@@ -98,6 +98,17 @@ An interactive Power BI report was developed, consisting of three main analytica
 - Custom tooltips.
 - Drill-through analysis.
 
+  ## Dashboard Preview
+
+### Sales Performance Overview
+![Sales Overview](screenshots/sales-overview.png)
+
+### Sales Diagnostics
+![Sales Diagnostics](screenshots/sales-diagnostics.png)
+
+### Time Analysis
+![Time Analysis](screenshots/Tooltip (Time-analysis+KPI).png)
+
 ## 7. Key Business Insights & Recommendations
 
 ### 7.1 Branch Performance
