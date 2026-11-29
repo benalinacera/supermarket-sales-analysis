@@ -1,2 +1,174 @@
-# supermarket-sales-analysis
-Supermarket Sales Analysis using Python and Power BI, covering data cleaning, exploratory data analysis (EDA), statistical analysis, business insights, and interactive dashboard development.
+# Supermarket Sales Analysis | Python & Power BI
+
+## 1. Project Overview
+
+This project focuses on analyzing supermarket sales data to evaluate business performance, understand customer purchasing behavior, and identify actionable business insights.
+
+The project follows an end-to-end data analysis workflow, using Python for data exploration and statistical analysis, and Power BI for interactive data visualization and business intelligence reporting.
+
+## 2. Dataset Description
+
+The dataset contains 1,000 transactions collected across three supermarket branches over a three-month period (January–March 2019).
+
+It includes 17 columns covering:
+
+- Branch and product information.
+- Customer demographics and purchasing behavior.
+- Sales, quantities, and financial variables.
+- Payment methods and customer ratings.
+- Transaction dates and times.
+
+## 3. Business Objectives
+
+The main objectives of this analysis are to:
+
+- Evaluate sales performance across branches and product lines.
+- Understand customer purchasing behavior.
+- Analyze payment method preferences.
+- Identify daily, hourly, and monthly sales trends.
+- Evaluate customer satisfaction.
+- Examine financial variables and profitability.
+- Generate actionable insights to support data-driven decision-making.
+
+## 4. Key Performance Indicators (KPIs)
+
+Five KPIs were selected to evaluate overall business performance:
+
+| KPI                       | Formula                            |
+| ------------------------- | ---------------------------------- |
+| Total Revenue             | SUM(Total)                         |
+| Total Transactions        | COUNT(Invoice ID)                  |
+| Total Quantity Sold       | SUM(Quantity)                      |
+| Average Order Value (AOV) | Total Revenue / Total Transactions |
+| Average Rating            | AVERAGE(Rating)                    |
+
+## 5. Tools & Technologies
+
+- **Python:** Data analysis and statistical exploration.
+- **Pandas & NumPy:** Data manipulation and numerical analysis.
+- **Matplotlib:** Data visualization.
+- **Jupyter Notebook:** Exploratory data analysis.
+- **Power BI:** Interactive dashboards and business intelligence reporting.
+- **DAX:** KPI calculations and analytical measures.
+- **Power Query:** Data transformation and preparation.
+
+## 6. Data Analysis Workflow
+
+### 6.1 Python – Exploratory Data Analysis (EDA)
+
+Python was used to perform data exploration and statistical analysis.
+
+Key activities included:
+
+- Data inspection and quality assessment.
+- Data cleaning and preparation.
+- Descriptive statistical analysis.
+- Univariate and bivariate analysis.
+- Distribution and skewness analysis.
+- Correlation analysis.
+- Outlier detection and investigation using the IQR method.
+- Data visualization.
+
+### 6.2 Power BI – Interactive Dashboard
+
+An interactive Power BI report was developed, consisting of three main analytical pages:
+
+**1. Sales Performance Overview**
+
+- Overall business performance.
+- KPI monitoring.
+- Sales comparison across branches and product lines.
+
+**2. Sales Diagnostics Analysis**
+
+- Detailed sales performance analysis.
+- Comparison across business dimensions.
+- Analysis of customer, product, and payment behavior.
+
+**3. Time Analysis**
+
+- Monthly, daily, and hourly sales trends.
+- Revenue, transaction, and quantity analysis.
+- Month-over-month performance analysis.
+
+**Interactive Features:**
+
+- Dynamic KPI cards.
+- Interactive slicers and filters.
+- Custom tooltips.
+- Drill-through analysis.
+
+## 7. Key Business Insights & Recommendations
+
+### 7.1 Branch Performance
+
+**Insight:** Branch C generated the highest revenue, while Branch A and Branch B recorded nearly identical revenue.
+
+**Recommendation:** Investigate Branch C's operational practices and sales patterns to identify practices that could improve performance across other branches.
+
+### 7.2 Product Performance
+
+**Insight:** Food and beverages generated the highest revenue, while Health and beauty recorded the lowest.
+
+**Recommendation:** Investigate customer demand, product availability, and pricing in Health and beauty before considering promotional strategies.
+
+### 7.3 Customer Behavior
+
+**Insight:** Normal customers generated slightly higher revenue than Members.
+
+**Recommendation:** Evaluate the effectiveness of the membership program and explore opportunities to increase purchasing activity among members.
+
+### 7.4 Payment Behavior
+
+**Insight:** Ewallet generated the highest revenue among the available payment methods.
+
+**Recommendation:** Maintain convenient digital payment options and investigate differences in purchasing patterns across payment methods.
+
+### 7.5 Time Analysis
+
+**Insight:** Revenue declined by 16.40% in February compared with January, then recovered by 12.59% in March. However, Average Order Value continued to decrease across both periods.
+
+This indicates that the March revenue recovery was primarily driven by an increase in transaction volume rather than higher spending per transaction.
+
+**Recommendation:**
+
+- Investigate the factors behind the February decline.
+- Monitor monthly sales trends and transaction volumes.
+- Explore cross-selling and product bundling strategies to increase Average Order Value.
+
+## 8. Key Statistical Findings
+
+- Financial variables exhibited positively skewed distributions.
+- Nine upper outliers were identified using the IQR method and retained after investigation because no obvious data errors were found.
+- Gross Margin Percentage remained constant at 4.76% across all transactions.
+
+## 9. Project Structure
+
+```text
+supermarket-sales-analysis/
+│
+├── README.md
+│
+├── python-analysis/
+│   └── supermarket_sales_analysis.ipynb
+│
+├── power-bi-dashboard/
+│   └── Supermarket_Sales_Dashboard.pbix
+│
+└── screenshots/
+    ├── sales-overview.png
+    ├── sales-diagnostics.png
+    └── time-analysis.png
+```
+
+## 10. Conclusion
+
+This project demonstrates an end-to-end data analysis workflow, combining Python for exploratory and statistical analysis with Power BI for interactive business intelligence reporting.
+
+By transforming raw sales data into meaningful business insights and recommendations, the project highlights how data analysis can support business performance evaluation and data-driven decision-making.
+
+## 11. Author
+
+**Nacera Benali**
+
+&#x20;Data Analyst&#x20;
