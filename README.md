@@ -94,6 +94,13 @@ An interactive Power BI report was developed, consisting of three main analytica
 - Revenue, transaction, and quantity analysis.
 - Month-over-month performance analysis.
 
+**4. Business Recommendations
+
+-Three key business recommendations based on analytical findings.
+-Actionable strategies for inventory management, product performance, and branch performance.
+
+-Practical suggestions to support business decision-making.
+
 **Interactive Features:**
 
 - Dynamic KPI cards.
