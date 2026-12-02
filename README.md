@@ -126,39 +126,72 @@ An interactive Power BI report was developed, consisting of four main pages:
 
 ### 7.1 Branch Performance
 
-**Insight:** Branch C generated the highest revenue, while Branch A and Branch B recorded nearly identical revenue.
+**Key Insights:**
 
-**Recommendation:** Investigate Branch C's operational practices and sales patterns to identify practices that could improve performance across other branches.
+- Branch C generated the highest revenue, while Branch A and Branch B recorded nearly identical revenue.
+- Branch C achieved the highest revenue despite selling fewer units than Branch A.
+- Branch C also recorded a higher Weighted Average Selling Price and Average Order Value (AOV), indicating differences in product mix and purchasing patterns across branches.
 
 ### 7.2 Product Performance
 
-**Insight:** Food and beverages generated the highest revenue, while Health and beauty recorded the lowest.
+**Key Insights:**
 
-**Recommendation:** Investigate customer demand, product availability, and pricing in Health and beauty before considering promotional strategies.
+- Food and Beverages generated the highest revenue among all product lines.
+- Health and Beauty recorded the lowest revenue.
+- Revenue differences between product lines were relatively small.
+- Product line performance varied across branches, with each branch performing better in certain product categories.
 
 ### 7.3 Customer Behavior
 
-**Insight:** Normal customers generated slightly higher revenue than Members.
+**Key Insights:**
 
-**Recommendation:** Evaluate the effectiveness of the membership program and explore opportunities to increase purchasing activity among members.
+- Normal customers generated slightly higher total revenue than Members.
 
 ### 7.4 Payment Behavior
 
-**Insight:** Ewallet generated the highest revenue among the available payment methods.
+**Key Insights:**
 
-**Recommendation:** Maintain convenient digital payment options and investigate differences in purchasing patterns across payment methods.
+- Ewallet generated the highest revenue among the available payment methods.
 
 ### 7.5 Time Analysis
 
-**Insight:** Revenue declined by 16.40% in February compared with January, then recovered by 12.59% in March. However, Average Order Value continued to decrease across both periods.
+**Key Insights:**
 
-This indicates that the March revenue recovery was primarily driven by an increase in transaction volume rather than higher spending per transaction.
+- Revenue declined by 16.40% in February compared with January, then recovered by 12.59% in March.
+- Average Order Value continued to decrease across both periods.
+- The March revenue recovery was primarily driven by an increase in transaction volume rather than higher spending per transaction.
 
-**Recommendation:**
+### 7.6 Top 3 Business Recommendations
 
-- Investigate the factors behind the February decline.
-- Monitor monthly sales trends and transaction volumes.
+Based on the findings of this analysis, the following recommendations are proposed to improve business performance and support better decision-making.
+
+#### 1. Improve Inventory Management and Product Performance
+
+**Recommended Actions:**
+
+- Monitor sales and inventory levels to avoid stock shortages.
+- Allocate inventory based on product demand and sales patterns.
+- Investigate customer demand, product availability, and pricing in Health and Beauty before considering promotional strategies.
+
+#### 2. Optimize Product and Branch Performance
+
+**Recommended Actions:**
+
+- Identify the best-performing product lines in each branch and investigate the reasons behind their success.
+- Analyze product placement, customer demand, and purchasing patterns across branches.
+- Share knowledge and best practices between branches.
+- Investigate the factors contributing to differences in selling prices and Average Order Value across branches.
+- Identify successful practices that could be adapted to improve the performance of other branches.
+
+#### 3. Increase Sales Value and Improve Customer Purchasing Behavior
+
+**Recommended Actions:**
+
+- Investigate the factors behind the February revenue decline and monitor monthly sales trends.
+- Track transaction volumes and Average Order Value to better understand changes in revenue.
 - Explore cross-selling and product bundling strategies to increase Average Order Value.
+- Evaluate the effectiveness of the membership program and identify opportunities to increase purchasing activity among Members.
+- Maintain convenient digital payment options and investigate differences in purchasing patterns across payment methods.
 
 ## 8. Key Statistical Findings
 
@@ -174,15 +207,17 @@ supermarket-sales-analysis/
 ├── README.md
 │
 ├── python-analysis/
-│   └── supermarket_sales_analysis.ipynb
+│   └── Supermarket Sales Data Analysis – (EDA, Data Cleaning & Statistical Analysis).ipynb
 │
 ├── power-bi-dashboard/
-│   └── Supermarket_Sales_Dashboard.pbix
+│   └── Supermarket Sales – Interactive Dashboard.pbix
 │
 └── screenshots/
-    ├── sales-overview.png
+    ├── Tooltip-Time-analysis.png
+    ├── Top-3-Business-Recommendations.png
     ├── sales-diagnostics.png
-    └── time-analysis.png
+    └── sales-overview.png
+
 ```
 
 ## 10. Conclusion
